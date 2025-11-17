@@ -51,3 +51,8 @@ Read through this page for a step by step breakdown of construction.
 
 
 8. Upload Arduino Code to circuit - once connected to power it should be good to go! (for reverence we used a USB-C connector to a regular plug in our lab.) 
+
+
+9. Once ready to go and plugged in, make sure the on/off switch is turned to the 'On' position (Green LED will turn on). The "off" position will turn the power to the unused power strip on the breadboard. 
+![20250722_125647](https://github.com/user-attachments/assets/c26ce4a6-d544-4d68-b67b-d9b3327271a0)
+![20250722_125612](https://github.com/user-attachments/assets/b340cf28-ef45-4bfa-81ce-ea7b3ac035bc)
