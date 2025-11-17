@@ -38,7 +38,7 @@ Read through this page for a step by step breakdown of construction.
 
 
 
-6. Put Pipette Holder on Servo motor (should be press fit into the teeth) - 
+6. Put Pipette Holder on Servo motor (should be press fit into the teeth, but you also can use included screws) - 
 ![20250722_125221](https://github.com/user-attachments/assets/518ee5d9-3de8-4bfd-a844-c5add45c1623)
 
 
