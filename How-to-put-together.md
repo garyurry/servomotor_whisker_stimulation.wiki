@@ -28,6 +28,9 @@ Read through this page for a step by step breakdown of construction.
 
 
 
+(After this you can Solder the circuit together)
+
+
 
 5. Put Servo Motor into holder - 
 ![20250722_125215](https://github.com/user-attachments/assets/e022b3dc-53bc-4cd4-9b80-a42fc8d013ff)
