@@ -28,7 +28,9 @@ Read through this page for a step by step breakdown of construction.
 
 
 
-(After this you can Solder the circuit together)
+(After this you can Solder the circuit together) - 
+![20250428_181048](https://github.com/user-attachments/assets/0ff1c6e0-f2ea-4bd9-b630-20f2cdead825)
+
 
 
 
